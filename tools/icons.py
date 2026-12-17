@@ -22,6 +22,7 @@ SITES = {  # folder: (glyph, font, background, glyph colour); font 'lucide' = gl
     'ThaiFast': ('ก', 'NotoSansThai-Bold.ttf', '#e8b04b', '#09090b'),
     'EngFast': ('Aa', 'NotoSans-Bold.ttf', '#e8b04b', '#09090b'),
     'SumerFast': ('𒀭', 'NotoSansCuneiform-Regular.ttf', '#e8b04b', '#09090b'),
+    'AkkadFast': ('𒈗', 'NotoSansCuneiform-Regular.ttf', '#e8b04b', '#09090b'),
     'BrainFast': ('brain', 'lucide', '#e8b04b', '#09090b'),
     'Cards': ('layers', 'lucide', '#e8b04b', '#09090b'),
 }
