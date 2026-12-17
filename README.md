@@ -11,6 +11,7 @@ ThaiFast — **движок** семейства *Fast: EngFast и SumerFast с�
 | ThaiFast | `~/Documents/ThaiFast` | `thai` | исходник движка |
 | EngFast | `~/Documents/EngFast` | `eng` | генерируется: `EngFast/tools/build.py` |
 | SumerFast | `~/Documents/SumerFast` | `sumer` | генерируется: `SumerFast/tools/gen.py` → `build.py` |
+| [AkkadFast](https://akkad.dateonymous.com/) — аккадский | AkkadFast | `~/www/akkad` | `AkkadFast/tools/build.py` из ThaiFast; см. README репозитория |
 | BrainFast | `~/Documents/BrainFast` | `brain` | самостоятельный `index.html` |
 | Meditat.io | `~/Documents/Meditat.io` | `meditatio` | самостоятельный `index.html` |
 
